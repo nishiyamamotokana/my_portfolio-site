@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript初心者がToDoリスト作成でハマったミスと解決方法</title>
+
+    <style>
+        header {
+            background: #333;
+            color: white;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+
+        pre {
+            background: #222;
+            color: #0f0;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="about.html">About</a>
+            <a href="works.html">Works</a>
+            <a href="blog.html">Blog</a>
+        </nav>
+    </header>
+
+    <h1>JavaScript初心者がToDoリスト作成でハマったミスと解決方法</h1>
+
+    <h2>やりたかったこと</h2>
+    <p>JavaScriptを使って、入力した内容をリストに追加する簡単なToDoアプリを作成したかった。</p>
+
+    <h2>起きた問題</h2>
+    <p>ボタンをクリックしても何も起こらず、リストに項目が追加されなかった。</p>
+
+    <h2>原因</h2>
+    <ul>
+        <li>getElementById を getElementId と書いていた（スペルミス）</li>
+        <li>createElement の大文字を間違えていた</li>
+        <li>コード自体は正しそうに見えたため、原因の特定に時間がかかった</li>
+    </ul>
+
+    <h2>Before / After</h2>
+
+    <h3>Before</h3>
+    <pre><code>
+const input = document.getElementId("inputText");
+</code></pre>
+
+    <h3>After</h3>
+    <pre><code>
+const input = document.getElementById("inputText");
+</code></pre>
+
+    <h2>解決方法</h2>
+    <p>コードを1行ずつ確認し、スペルミスを修正することで正常に動作するようになった。</p>
+
+    <h2>学んだこと</h2>
+    <p>JavaScriptは1文字のミスでも動作しなくなるため、エラーの原因を1つずつ丁寧に確認することが重要だと分かった。</p>
+
+    <h2>感想</h2>
+    <p>最初は原因が分からず混乱したが、小さなミスでも動かなくなることを実感し、デバッグの重要性を理解できた。</p>
+
+    <a href="blog.html">← 記事一覧に戻る</a>
+
+</body>
+
+</html>

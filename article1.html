@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ページ遷移で詰まった話</title>
+
+    <style>
+        header {
+            background: #333;
+            color: white;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Portfolio</h1>
+    <nav>
+        <a href="about.html">About</a>
+        <a href="works.html">Works</a>
+        <a href="blog.html">Blog</a>
+    </nav>
+    
+</header>
+
+<h1>ページ遷移で詰まった話</h1>
+
+<h2>やりたかったこと</h2>
+<p>navをクリックしたら別ページに移動したかった。</p>
+
+<h2>詰まったポイント</h2>
+<p>#のリンクとの違いが分からなかった。</p>
+
+<h2>原因</h2>
+<p>同じページ内リンクと別ページリンクの違いを理解していなかった。</p>
+
+<h2>解決方法</h2>
+<p>別のHTMLファイルを作り、hrefにファイル名を書くことで解決した。</p>
+
+<h2>学んだこと</h2>
+<p>ページ遷移には新しいHTMLファイルが必要で、同じフォルダに置けばリンクできる。</p>
+
+<a href="blog.html">Blog一覧へ</a>
+</body>
+</html>

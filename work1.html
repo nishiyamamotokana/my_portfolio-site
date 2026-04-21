@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Works</title>
+
+    <style>
+        header {
+            background: #333;
+            color: white;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="about.html">About</a>
+            <a href="works.html">Works</a>
+            <a href="blog.html">Blog</a>
+        </nav>
+
+    </header>
+
+
+        <input type="text" id="inputText" placeholder="メモを書こう">
+        <button id="addbutton">追加</button>
+        <ul id="list"></ul>   
+        <a href="index.html">ホームへ</a>
+
+    <script>
+
+        const input = document.getElementById("inputText");
+        const button = document.getElementById("addbutton");
+        const list = document.getElementById("list");
+
+        button.addEventListener("click" ,function(){
+            const text = input.value;
+            const li = document.createElement("li");
+            li.textContent = text;
+            list.appendChild(li);
+
+            input.value = "";
+    });
+    </script>
+</body>
+
+</html>

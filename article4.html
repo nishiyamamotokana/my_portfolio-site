@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ページ遷移で詰まった話</title>
+
+    <style>
+        header {
+            background: #333;
+            color: white;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="about.html">About</a>
+            <a href="works.html">Works</a>
+            <a href="blog.html">Blog</a>
+        </nav>
+
+    </header>
+
+    <h1>HTMLのコードを記事内に表示できなかった原因と解決方法</h1>
+
+    <h2>やりたかったこと</h2>
+    <p>ブログ内にhtmlコードを載せたい</p>
+
+    <h2>問題</h2>
+    <p>&lt;p>内にHTMLコードを書いたが、コードとして表示されず要素として表示されてしまった</p>
+
+    <h2>原因</h2>
+    <p>HTMLは&lt;input>や&lt;button>などのタグを「要素」として解釈するため、そのまま書くとコードではなく実際のHTMLとして処理されてしまうため。</p></p>
+
+    <h2>解決方法</h2>
+    <p>コードをそのまま表示するためには、&lt;pre>&lt;code>タグで囲む必要がある。</p>
+    <p>さらに、HTMLタグはそのまま書くと実行されてしまうため、以下のように変換する必要がある。</p>
+    <ul>
+        <li>&lt; → &amp;lt;</li>
+        <li>&gt; → &amp;gt;</li>
+    </ul>
+
+    <h2>学んだこと</h2>
+    <p>HTMLではタグは自動的に解釈されるため、コードとして表示したい場合は特別な書き方（エスケープ）が必要であると理解した。</p>
+
+    <a href="blog.html">Blog一覧へ</a>
+</body>
+
+</html>
